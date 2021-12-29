@@ -16,7 +16,7 @@ It's unproven.  Wait, you just told us it's proven!  Well, yes and no.  Certainl
 
 This takes a leap of faith.  It "should" work because we've vast experience doing this "kind" of thing.  We've thought about it carefully.  There aren't many gotchas that haven't already got us.  These APIs have been reviewed and tested.  But, to date, it hasn't been used in production (that we know of).  
 
-But, there will be bugs.  You have our commitment to fix them in a "timely" manner on a "best effort" basis.  Security defects will be given priority.  Also, we'll answer your questions on getting started and integrating with python apps.  We'll learn together with the benefit being our application security is not haphazard and uses best practices.  That's not exactly a guarantee, but it's the best we've got.
+There will be bugs.  You have our commitment to fix them in a "timely" manner on a "best effort" basis.  Security defects will be given priority.  Also, we'll answer your questions on getting started and integrating with python apps.  We'll learn together with the benefit being our application security is not haphazard and uses best practices.  That's not exactly a guarantee, but it's the best we've got.
 
 --
 Shawn
