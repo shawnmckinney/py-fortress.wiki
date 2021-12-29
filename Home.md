@@ -12,7 +12,7 @@ It's unproven.  Wait, you just told us it's proven?  Well, yes and no.  Certainl
 
 ## So Why Should We Use It?
 
-This one takes a leap of faith.  It's based on the same object and data model as Apache Fortress.  We know we're good there as there are plenty of implementations using it.  It also uses python-ldap toolkit to access LDAP, which is also proven.  But, there'll be some bugs.  You have our commitment that we'll fix them in a timely manner on a best effort basis.  Also, we'll answer your questions on getting started and integrating with python apps.  We'll learn together with the obvious benefit being to you that your application security will be not be haphazard and that it uses an approach that follows best practices.  That's not a guarantee, but it's the best we've got.
+This one takes a leap of faith.  It's based on the same object and data model as Apache Fortress.  We know we're good there as there are plenty of implementations using it.  It also uses python-ldap toolkit to access LDAP, which is also proven.  But, there'll be some bugs.  You have our commitment that we'll fix them in a timely manner on a best effort basis.  Also, we'll answer your questions on getting started and integrating with python apps.  We'll learn together with the benefit being your application security will be not be haphazard and uses best practices.  That's not a guarantee, but it's the best we've got.
 
 --
 Shawn
