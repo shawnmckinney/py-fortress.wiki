@@ -12,7 +12,7 @@ It's unproven.  Wait, you just told us it's proven!  Well, yes and no.  Certainl
 
 ## So Why Should We Use It?
 
-This takes a leap of faith.  PY-Fortress uses the same logical and physical data model as Apache Fortress.  We're good there because plenty of implementations use it.  It also uses python-ldap toolkit to access LDAP, which is also proven.  But, there will be bugs.  You have our commitment to fix in a "timely" manner on a "best effort" basis.  Also, we'll answer your questions on getting started and integrating with python apps.  We'll learn together with the benefit being your security is not haphazard and uses best practices.  That's not a guarantee, but it's the best we've got.
+This takes a leap of faith.  PY-Fortress uses the same logical and physical data model as Apache Fortress.  We're good there because plenty of implementations use it.  It also uses [python-ldap](https://github.com/python-ldap/python-ldap) to access LDAP, which is also proven.  But, there will be bugs.  You have our commitment to fix them in a "timely" manner on a "best effort" basis.  Security defects will be given priority.  Also, we'll answer your questions on getting started and integrating with python apps.  We'll learn together with the benefit being your security is not haphazard and uses best practices.  That's not a guarantee, but it's the best we've got.
 
 --
 Shawn
