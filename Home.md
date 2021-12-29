@@ -2,7 +2,7 @@
 
 Role-Based Access Control (RBAC) APIs for python projects.  The back-end is LDAP, an industry standard and proven means of processing security operations and data.  Yes, it would be easier for projects to get started with something simple, like file-based.  But, there are far too many drawbacks of that approach when in production.
 
-PY-Fortress uses the same logical and physical data model as Apache Fortress, which has been in widespread use for some time.  It depends on [python-ldap](https://github.com/python-ldap/python-ldap) to access LDAP, which is also proven, efficient and most important -- stable.  
+PY-Fortress uses the same logical and physical data model as Apache Fortress, which has been in widespread use for some time.  It depends on [python-ldap](https://github.com/python-ldap/python-ldap) to access LDAP, which is proven, efficient and most important -- stable.  
 
 ## Why Not Just Use Apache Fortress?
 
