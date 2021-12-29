@@ -8,7 +8,7 @@ We're talking python here and Apache Fortress is written in Java.  Yes, you coul
 
 ## Why Not PY-Fortress
 
-A couple of reasons.  First, it's unproven.  Wait, you just told us it's proven?  Well, yes and no.  Certainly, using LDAP to store and process security data is.  Also, the Apache Fortress way of performing authorization by calling APIs is a best practice.  But, this particular python API implementation is still, um, experimental.  It 'should' work and there has been careful thought reviewing and testing the APIs, but to date, it hasn't been used in production (that we know of).  
+A couple of reasons.  First, it's unproven.  Wait, you just told us it's proven?  Well, yes and no.  Certainly, using LDAP to store and process security data is.  Also, the Apache Fortress way of performing authorization by calling RBAC APIs is a best practice.  But, this particular python API implementation is still, um, experimental.  It 'should' work and there has been careful thought reviewing and testing the APIs, but to date, it hasn't been used in production (that we know of).  
 
 ## So Why Should We Use It?
 
