@@ -8,11 +8,13 @@ We're talking python here and Apache Fortress is written in Java.  Yes, you coul
 
 ## Why Not PY-Fortress
 
-It's unproven.  Wait, you just told us it's proven!  Well, yes and no.  Certainly, using LDAP to store and process security data are.  Also, the Apache Fortress way of performing authorization by calling RBAC APIs is a best practice.  But, this particular python API implementation is still, um, "fresh".  It "should" work because we've vast experience doing this "kind" of thing.  We've thought about it carefully.  There aren't many gotchas that haven't already got us.  These APIs have been reviewed and tested.  But, to date, it hasn't been used in production (that we know of).  
+It's unproven.  Wait, you just told us it's proven!  Well, yes and no.  Certainly, using LDAP to store and process security data are.  Also, the Apache Fortress way of performing authorization by calling RBAC APIs is a best practice.  But, this particular python API implementation is still, um, "fresh".
 
 ## So Why Should We Use It?
 
-This takes a leap of faith.  PY-Fortress uses the same logical and physical data model as Apache Fortress.  We're good there because plenty of implementations use it and it's stable.  It depends on [python-ldap](https://github.com/python-ldap/python-ldap) to access LDAP, which is also proven, efficient and most important -- stable.  But, there will be bugs.  You have our commitment to fix them in a "timely" manner on a "best effort" basis.  Security defects will be given priority.  Also, we'll answer your questions on getting started and integrating with python apps.  We'll learn together with the benefit being our application security is not haphazard and uses best practices.  That's not exactly a guarantee, but it's the best we've got.
+This takes a leap of faith.  It "should" work because we've vast experience doing this "kind" of thing.  We've thought about it carefully.  There aren't many gotchas that haven't already got us.  These APIs have been reviewed and tested.  But, to date, it hasn't been used in production (that we know of).  
+
+PY-Fortress uses the same logical and physical data model as Apache Fortress.  We're good there because plenty of implementations use it and it's stable.  It depends on [python-ldap](https://github.com/python-ldap/python-ldap) to access LDAP, which is also proven, efficient and most important -- stable.  But, there will be bugs.  You have our commitment to fix them in a "timely" manner on a "best effort" basis.  Security defects will be given priority.  Also, we'll answer your questions on getting started and integrating with python apps.  We'll learn together with the benefit being our application security is not haphazard and uses best practices.  That's not exactly a guarantee, but it's the best we've got.
 
 --
 Shawn
